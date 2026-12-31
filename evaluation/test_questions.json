@@ -1,0 +1,47 @@
+
+[
+    {
+        "question": "What is the price of the Peri-Peri Chicken Rice Bowl?",
+        "expected_answer": "269",
+        "expected_type": "rag",
+        "must_contain_source": "Peri-Peri Chicken Rice Bowl"
+    },
+    {
+        "question": "Which food contains edamame?",
+        "expected_answer": "Tofu & Edamame Green Bowl",
+        "expected_type": "rag",
+        "must_contain_source": "Tofu & Edamame Green Bowl"
+    },
+    {
+        "question": "Does the menu contain quinoa?",
+        "expected_answer": "quinoa",
+        "expected_type": "rag",
+        "must_contain_source": "quinoa"
+    },
+    {
+        "question": "How much protein does the Grilled Chicken Power Bowl contain?",
+        "expected_answer": "42g",
+        "expected_type": "rag",
+        "must_contain_source": "Grilled Chicken Power Bowl"
+    },
+    {
+        "question": "What is the cheapest food on the menu?",
+        "expected_answer": "Two Boiled Eggs",
+        "expected_type": "cheapest"
+    },
+    {
+        "question": "Which vegetarian food has the highest protein?",
+        "expected_answer": "Paneer Protein Bowl; Banana Peanut Butter Shake",
+        "expected_type": "highest_protein"
+    },
+    {
+        "question": "What is the price of the salmon quinoa sushi bowl?",
+        "expected_answer": "I don't know.",
+        "expected_type": "rag"
+    },
+    {
+        "question": "Does the menu contain salmon?",
+        "expected_answer": "I don't know.",
+        "expected_type": "rag"
+    }
+]
